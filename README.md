@@ -40,10 +40,14 @@ The tools show on the connector page after you press **Connect** and sign in.
 3. Open the installed plugin, press **Connect** on the UseMyContext connector, and sign in with your
    email code.
 
-No account yet? It is created when you sign in. The free plan is enough to try it.
+No account yet? It is created when you sign in. The free UseMyContext plan is enough to try it.
 
-Skills need a Perplexity plan that includes Computer. In an organization, your admin must allow custom
-plugins and connectors.
+Connecting needs a paid Perplexity plan (Pro or Max): on Perplexity's free plan the Connect button asks
+you to upgrade. Skills need a Perplexity plan that includes Computer. In an organization, your admin must
+allow custom plugins and connectors.
+
+We have imported the plugin ourselves; we have not yet walked the sign-in end to end on a paid plan, so
+tell us at hello@usemycontext.ai if anything stops you.
 
 ## Try it
 
