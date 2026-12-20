@@ -1,6 +1,6 @@
 {
   "name": "usemycontext",
   "description": "UseMyContext.ai is the AI Context Manager you own. Connect it once and Perplexity reads who you are, what you are working on, your files and your clouds, so answers start from your context instead of from zero. Read-only against your data; new facts wait for your yes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": "https://github.com/usemycontext/perplexity-plugin"
 }

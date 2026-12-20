@@ -7,7 +7,25 @@ description: Use whenever a request touches the user personally - who they are, 
 
 UseMyContext.ai is the user's own AI Context Manager. It holds their context (who they are, how they
 work, what they are working on), the files they added and the clouds they connected, and serves it to
-any AI app over MCP. You read it through the `usemycontext` connector.
+any AI app over MCP. You read it through the `UseMyContext` connector.
+
+## The 13 tools
+
+| Tool | What it does |
+|---|---|
+| `profile` | The user's compiled context: who they are, how they work, what they are working on. Call it first. |
+| `list_profiles` | The user's separate contexts (work, personal, each client), with names, @handles and privacy. |
+| `ask_docs` | Answers a question from the user's files with cited passages. |
+| `search_files` | Finds files by name or content. |
+| `get_file` | Reads one file's full text. |
+| `list_files` | Lists the files in the context. |
+| `query_table` | Exact counts, sums, filters and group-bys over one spreadsheet or CSV. |
+| `search` | Same as `search_files`, in the deep-research shape. |
+| `fetch` | Same as `get_file`, in the deep-research shape. |
+| `shared_context` | Reads contexts other people shared with the user. |
+| `suggest_update` | Files a new fact as a suggestion the user approves (the only write). |
+| `account` | The user's plan, storage, and how fresh their clouds are (last and next check). |
+| `info` | What UseMyContext is and what this connection can and cannot do. |
 
 ## Use it before you guess
 
